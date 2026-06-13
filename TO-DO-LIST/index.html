@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LavenderFlow - Smart To-Do Manager</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Sortable/1.15.0/Sortable.min.js"></script>
+</head>
+
+<body>
+
+<div class="background-shapes">
+<div class="shape one"></div>
+<div class="shape two"></div>
+<div class="shape three"></div>
+</div>
+
+<header>
+<h1>🌸 LavenderFlow</h1>
+<p>Smart Task Manager</p>
+
+<div class="top-actions">
+<button id="themeBtn">🌙 Theme</button>
+</div>
+</header>
+
+<section class="dashboard">
+
+<div class="card">
+<h3>Total Tasks</h3>
+<span id="totalTasks">0</span>
+</div>
+
+<div class="card">
+<h3>Completed</h3>
+<span id="completedTasks">0</span>
+</div>
+
+<div class="card">
+<h3>Pending</h3>
+<span id="pendingTasks">0</span>
+</div>
+
+<div class="card">
+<h3>Progress</h3>
+<span id="progressPercent">0%</span>
+</div>
+
+</section>
+
+<section class="progress-section">
+
+<div class="progress-bar">
+<div class="progress-fill" id="progressFill"></div>
+</div>
+
+</section>
+
+<section class="task-form">
+
+<input type="text" id="taskInput" placeholder="Enter task">
+
+<select id="category">
+<option>Personal</option>
+<option>Work</option>
+<option>Study</option>
+<option>Fitness</option>
+</select>
+
+<select id="priority">
+<option>High</option>
+<option>Medium</option>
+<option>Low</option>
+</select>
+
+<input type="datetime-local" id="taskDate">
+
+<button id="addTask">Add Task</button>
+
+</section>
+
+<section class="controls">
+
+<input type="text" id="searchInput" placeholder="Search tasks...">
+
+<select id="filter">
+<option value="all">All</option>
+<option value="active">Active</option>
+<option value="completed">Completed</option>
+</select>
+
+</section>
+
+<ul id="taskList"></ul>
+
+<div id="toast"></div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
